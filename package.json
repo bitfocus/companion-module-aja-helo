@@ -1,6 +1,6 @@
 {
 	"name": "aja-helo",
-	"version": "2.5.0",
+	"version": "2.5.1",
 	"main": "index.js",
 	"scripts": {
 		"test": "node --test test/test-module.js test/mock/test-lyrebird.js",
